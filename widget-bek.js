@@ -560,6 +560,8 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
 
            largura total. Diferenca pedida: SEM fundo — borda e texto PRETOS (#111). */
 
+        /* 22/12/2026: o tema da Bek zera os checkboxes; sem isto o aceite some */
+        #q-modal-ia #q-accept-terms { -webkit-appearance: auto !important; appearance: auto !important; display: inline-block !important; width: 17px !important; height: 17px !important; min-width: 17px !important; margin: 0 6px 0 0 !important; padding: 0 !important; opacity: 1 !important; position: static !important; flex-shrink: 0; accent-color: #3d5541; vertical-align: middle; }
         .q-btn-inline-provador {
 
             display: flex; align-items: center; justify-content: center; gap: 7px;
