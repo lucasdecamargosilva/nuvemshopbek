@@ -580,6 +580,9 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
 
         .q-btn-inline-provador:hover { background: #3f5645; color: #fff; }
 
+        /* o tema da Bek achata campos de texto */
+        #q-modal-ia #q-phone { height: 52px !important; min-height: 52px !important; padding: 0 16px !important; margin: 0 !important; width: 100% !important; font-size: 16px !important; line-height: normal !important; background: #f3f6f2 !important; border: 1.5px solid #dbe3da !important; border-radius: 12px !important; box-shadow: none !important; }
+        #q-modal-ia #q-phone:focus { border-color: #3f5645 !important; background: #fff !important; }
         .q-btn-inline-provador svg { width: 14px; height: 14px; flex-shrink: 0; }
 
 
